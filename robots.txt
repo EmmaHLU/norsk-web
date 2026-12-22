@@ -1,0 +1,3 @@
+# Internal testing only: allow crawling at public launch.
+User-agent: *
+Disallow: /
